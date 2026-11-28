@@ -1,9 +1,10 @@
-# pytorch-cifer10.py
+<p align="center"><img src="docs/assets/banner.png" alt="pytorch-cifer10.py: Simple PyTorch image classifiers for CIFAR-10 and MNIST with TensorBoard" width="880"></p>
+<p align="center"><strong>Simple PyTorch image classifiers for CIFAR-10 and MNIST with TensorBoard</strong></p>
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/pytorch-cifer10.py" alt="License"></a> <a href="https://github.com/conao3/pytorch-cifer10.py/stargazers"><img src="https://img.shields.io/github/stars/conao3/pytorch-cifer10.py?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+<h1>pytorch-cifer10.py</h1>
 
 A collection of PyTorch image classifiers for CIFAR-10 and MNIST datasets, with TensorBoard integration for training visualization.
-
-[![License](https://img.shields.io/github/license/conao3/pytorch-cifer10.py.svg?style=flat-square)](https://github.com/conao3/pytorch-cifer10.py/blob/master/LICENSE)
-[![Release](https://img.shields.io/github/tag/conao3/pytorch-cifer10.py.svg?style=flat-square)](https://github.com/conao3/pytorch-cifer10.py/releases)
 
 ## Overview
 
