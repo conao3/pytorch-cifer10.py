@@ -1,95 +1,46 @@
 <p align="center"><img src="docs/assets/banner.png" alt="pytorch-cifer10.py: Simple PyTorch image classifiers for CIFAR-10 and MNIST with TensorBoard" width="880"></p>
 <p align="center"><strong>Simple PyTorch image classifiers for CIFAR-10 and MNIST with TensorBoard</strong></p>
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/pytorch-cifer10.py" alt="License"></a> <a href="https://github.com/conao3/pytorch-cifer10.py/stargazers"><img src="https://img.shields.io/github/stars/conao3/pytorch-cifer10.py?style=flat" alt="GitHub stars"></a></p>
-<p align="center"><a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
-<h1>pytorch-cifer10.py</h1>
+<p align="center"><a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#scripts">Scripts</a> | <a href="#license">License</a></p>
 
-A collection of PyTorch image classifiers for CIFAR-10 and MNIST datasets, with TensorBoard integration for training visualization.
-
-## Overview
-
-This repository provides simple, educational implementations of convolutional neural networks (CNNs) for image classification tasks using PyTorch. It includes training scripts for both CIFAR-10 and MNIST datasets, along with experiments using different architectures and loss functions.
-
-## Features
-
-- **CIFAR-10 Classifier** - Custom CNN architecture with TensorBoard logging for loss and accuracy tracking
-- **MNIST Classifier** - Lightweight CNN for handwritten digit recognition
-- **ResNet18 Baseline** - Pretrained ResNet18 evaluation on CIFAR-10
-- **GPU Support** - Automatic CUDA detection and GPU acceleration
-- **TensorBoard Integration** - Real-time training metrics visualization
-
-## Requirements
-
-- Python 3.6+
-- PyTorch
-- torchvision
-- TensorBoard
+Learning PyTorch training loops and TensorBoard metric logging is easier with minimal, self-contained scripts rather than large training frameworks. `pytorch-cifer10.py` collects three compact educational image classification scripts covering CIFAR-10 and MNIST. Each script logs training metrics to `./logs` so you can inspect loss curves and model graphs in TensorBoard right away.
 
 ## Installation
 
+Clone the repository and install PyTorch, torchvision, and TensorBoard:
+
 ```bash
-# Install core dependencies
+git clone https://github.com/conao3/pytorch-cifer10.py.git
+cd pytorch-cifer10.py
 pip install torch torchvision tensorboard
-
-# Optional: Install development tools
-pip install rope jedi flake8 autopep8 yapf black
-
-# Optional: Install segmentation models (for extended experiments)
-pip install segmentation-models-pytorch
 ```
 
 ## Usage
 
-### Training the CIFAR-10 Classifier
+Run any of the training or evaluation scripts from the repository root:
 
 ```bash
 python pytorch-cifer10.py
-```
-
-This trains a CNN on the CIFAR-10 dataset for 6 epochs and logs training metrics to TensorBoard. Training progress is printed every 2000 mini-batches.
-
-### Training the MNIST Classifier
-
-```bash
 python pytorch-mnist.py
-```
-
-Trains a CNN on the MNIST dataset for 2 epochs. The trained model is saved to `mnist_net.pth`.
-
-### Evaluating with Pretrained ResNet18
-
-```bash
 python pytorch-unet-cifer10.py
 ```
 
-Evaluates a pretrained ResNet18 model on the CIFAR-10 test set.
-
-### Viewing TensorBoard Logs
+Launch TensorBoard to inspect logged scalar metrics and graphs:
 
 ```bash
 tensorboard --logdir=./logs
 ```
 
-Then open http://localhost:6006 in your browser.
+Open `http://localhost:6006` in your browser to view the training curves.
 
-## Project Structure
+## Scripts
 
-```
-pytorch-cifer10.py/
-├── pytorch-cifer10.py      # CIFAR-10 classifier with TensorBoard
-├── pytorch-mnist.py        # MNIST classifier
-├── pytorch-unet-cifer10.py # ResNet18 evaluation
-└── README.md
-```
+| Script | Dataset | Details |
+| --- | --- | --- |
+| `pytorch-cifer10.py` | CIFAR-10 | Trains a custom CNN for 6 epochs and logs metrics to `./logs`. |
+| `pytorch-mnist.py` | MNIST | Trains a classifier for 2 epochs and saves weights to `mnist_net.pth`. |
+| `pytorch-unet-cifer10.py` | CIFAR-10 | Evaluates a ResNet18 model on CIFAR-10 with TensorBoard logging. |
 
 ## License
 
-MIT License
-
-Copyright (c) Naoya Yamashita
-
-See [LICENSE](./LICENSE) for details.
-
-## Author
-
-Naoya Yamashita ([@conao3](https://github.com/conao3))
+Licensed under the [Apache License 2.0](LICENSE). Copyright (c) conao3.
